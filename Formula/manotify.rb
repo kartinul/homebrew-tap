@@ -1,7 +1,8 @@
-# shortcut: HEAD only until there is a tagged release; then add url + sha256.
 class Manotify < Formula
   desc "Send native macOS notifications from the command line"
   homepage "https://github.com/kartinul/manotify"
+  url "https://github.com/kartinul/manotify/archive/refs/tags/v1.0.0.tar.gz"
+  sha256 "e4508880890c041a0aa450189a85d213d8d644a9f01d7a431a6736c51d36bec0"
   license "MIT"
   head "https://github.com/kartinul/manotify.git", branch: "main"
 
